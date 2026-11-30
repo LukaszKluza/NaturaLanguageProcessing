@@ -15,3 +15,8 @@ dependencies = [
     "sentence-transformers>=6.2.0",
     "transformers[torch]>=5.22.2",
 ]
+
+[dependency-groups]
+dev = [
+    "ipykernel>=7.4.0",
+]
