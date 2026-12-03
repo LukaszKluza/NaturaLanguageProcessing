@@ -8,12 +8,15 @@ dependencies = [
     "joblib>=1.6.0",
     "matplotlib>=3.11.2",
     "numpy>=2.5.4",
+    "ollama>=0.6.4",
     "pandas>=3.0.6",
+    "pl-core-news-lg",
     "pyarrow>=26.0.0",
     "requests>=2.34.2",
     "scikit-learn>=1.9.1",
     "seaborn>=0.13.2",
     "sentence-transformers>=6.2.0",
+    "spacy>=3.8.18",
     "transformers[torch]>=5.22.2",
 ]
 
@@ -21,3 +24,6 @@ dependencies = [
 dev = [
     "ipykernel>=7.4.0",
 ]
+
+[tool.uv.sources]
+pl-core-news-lg = { url = "https://github.com/explosion/spacy-models/releases/download/pl_core_news_lg-3.8.0/pl_core_news_lg-3.8.0-py3-none-any.whl" }
