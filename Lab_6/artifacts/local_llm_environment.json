@@ -1,0 +1,40 @@
+{
+  "os": "Windows 10 (10.0.19045)",
+  "cpu": "AMD64 Family 25 Model 33 Stepping 2, AuthenticAMD",
+  "physical_cores": 6,
+  "logical_threads": 12,
+  "cpu_freq": "3.70 GHz (max: 3.70 GHz)",
+  "ram_total_gb": 34.3,
+  "gpu": "NVIDIA GeForce RTX 3050",
+  "vram_total_gb": 8.59,
+  "ollama_version": "0.40.17",
+  "available_models": [
+    "gemma3:4b-it-q8_0",
+    "gemma3:4b",
+    "gemma3:1b",
+    "qwen3-coder:480b-cloud"
+  ],
+  "selected_models": [
+    {
+      "name": "gemma3:4b-it-q8_0",
+      "family": "gemma3",
+      "parameter_size": "3.9B",
+      "quantization": "Q8_0",
+      "file_size_gb": 4.99
+    },
+    {
+      "name": "gemma3:4b",
+      "family": "gemma3",
+      "parameter_size": "3.9B",
+      "quantization": "Q4_K_M",
+      "file_size_gb": 3.35
+    },
+    {
+      "name": "gemma3:1b",
+      "family": "gemma3",
+      "parameter_size": "999.89M",
+      "quantization": "Q4_K_M",
+      "file_size_gb": 0.81
+    }
+  ]
+}
